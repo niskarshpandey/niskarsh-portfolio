@@ -15,7 +15,7 @@ export const PERSONAL_INFO = {
   githubUrl: 'https://github.com/niskarshpandey',
   // Place your latest resume PDF inside /public/resume.pdf and set:
   // resumeUrl: '/resume.pdf',
-  resumeUrl: '',
+  resumeUrl: '/resume.pdf',
   summary:
     'Frontend Developer with 1+ year of experience contributing to enterprise web applications and database-driven workflows. Hands-on experience with React.js, JavaScript, Redux Toolkit, and Tailwind CSS, including government accounting and HRMS modules. Also experienced in Oracle Forms & Reports, SQL, and Oracle database support.',
   highlights: [
