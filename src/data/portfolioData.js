@@ -11,7 +11,7 @@ export const PERSONAL_INFO = {
   phone: '+91 8707377528',
   whatsappNumber: '918707377528',
   email: 'niskarshmanipandey20@gmail.com',
-  linkedinUrl: 'https://www.linkedin.com/in/niskarshmanipandey',
+  linkedinUrl: 'https://www.linkedin.com/in/niskarsh-mani-pandey-013620249/',
   githubUrl: 'https://github.com/niskarshpandey',
   // Place your latest resume PDF inside /public/resume.pdf and set:
   // resumeUrl: '/resume.pdf',
